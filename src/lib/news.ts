@@ -34,7 +34,7 @@ function parseDate(dateString: string): number {
 }
 
 
-// ✅ Newest FIRST guaranteed
+// Newest FIRST guaranteed
 export function getAllNews(): News[] {
 
   return [...newsData.posts]

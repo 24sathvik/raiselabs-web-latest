@@ -10,7 +10,7 @@ import { getAllNews } from "@/lib/news"
 
 const newsItems = getAllNews()
 
-// ✅ bulletproof date formatter
+// bulletproof date formatter
 function formatDate(dateString: string) {
 
   if (!dateString) return ""
