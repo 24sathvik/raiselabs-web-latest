@@ -1,6 +1,6 @@
 {
-  "name": "MyWebSite",
-  "short_name": "MySite",
+  "name": "Raise Lab Equipment",
+  "short_name": "Raise Lab",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",
